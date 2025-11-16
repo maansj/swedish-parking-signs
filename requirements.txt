@@ -1,0 +1,9 @@
+torch>=1.13.0
+torchvision
+pillow
+numpy
+matplotlib
+tqdm
+easyocr
+scikit-image
+opencv-python
